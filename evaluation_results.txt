@@ -1,0 +1,67 @@
+EVALUATION RESULTS - QR and Link Scam Checker
+A link is flagged as suspicious when its score is above 25.
+
+Safe links tested:       20
+Suspicious links tested: 20
+
+                      Flagged     Not flagged
+Actually suspicious     18             2     
+Actually safe            1            19     
+
+Accuracy:          92.5%
+Precision:         94.7%   (of flagged links, how many were really suspicious)
+Recall:            90.0%   (of suspicious links, how many were caught)
+False alarm rate:  5.0%   (safe links wrongly flagged)
+
+MISTAKES
+- FALSE ALARM (safe link flagged)
+    https://login.microsoftonline.com/
+    score 45; warnings: Lookalike domain, Suspicious keywords
+- MISSED SCAM (suspicious link passed)
+    http://hbl-online-banking.net/login
+    score 25; warnings: No HTTPS encryption, Suspicious keywords
+- MISSED SCAM (suspicious link passed)
+    http://wallet-recover.xyz/otp
+    score 25; warnings: No HTTPS encryption, Suspicious keywords
+
+ALL RESULTS
+OK  [safe      ] score   0 passed   https://www.google.com/maps
+OK  [safe      ] score   0 passed   https://www.facebook.com/help
+OK  [safe      ] score   0 passed   https://www.microsoft.com/en-us/windows
+OK  [safe      ] score   0 passed   https://github.com/python/cpython
+OK  [safe      ] score   0 passed   https://au.edu.pk/admissions
+OK  [safe      ] score   0 passed   https://en.wikipedia.org/wiki/Cybersecurity
+OK  [safe      ] score   0 passed   https://www.python.org/downloads
+OK  [safe      ] score   0 passed   https://www.bbc.co.uk/news
+OK  [safe      ] score   0 passed   https://stackoverflow.com/questions/1234
+OK  [safe      ] score   0 passed   https://www.dawn.com/news
+OK  [safe      ] score   0 passed   https://www.nust.edu.pk/admissions
+OK  [safe      ] score   0 passed   https://www.who.int/health-topics
+OK  [safe      ] score   0 passed   https://www.mozilla.org/firefox
+OK  [safe      ] score   0 passed   https://www.nasa.gov/missions
+OK  [safe      ] score   0 passed   https://docs.python.org/3/library/urllib.html
+OK  [safe      ] score  10 passed   https://www.netflix.com/account
+OK  [safe      ] score  15 passed   http://www.example.org/
+OK  [safe      ] score  10 passed   https://accounts.spotify.com/login
+OK  [safe      ] score   0 passed   https://gitlab.com/explore
+ERR [safe      ] score  45 flagged  https://login.microsoftonline.com/
+OK  [suspicious] score  45 flagged  https://paypal-secure-login.net/signin
+OK  [suspicious] score  60 flagged  http://amazonn-prizes.com/claim
+OK  [suspicious] score  45 flagged  https://faceb00k-security.net/verify
+OK  [suspicious] score  55 flagged  http://192.168.50.12/bank/login
+OK  [suspicious] score  30 flagged  https://bit.ly/free-prize
+OK  [suspicious] score  35 flagged  http://tinyurl.com/a8Xk2
+OK  [suspicious] score  55 flagged  https://www.microsoft.com@secure-update.biz/login
+OK  [suspicious] score  40 flagged  https://login.microsoft.com.verify-account.xyz/
+OK  [suspicious] score  60 flagged  http://jazzcash-bonus.com/claim
+OK  [suspicious] score  45 flagged  https://easypaisa-rewards.net/claim
+OK  [suspicious] score  45 flagged  https://nadra-verification.org/update
+OK  [suspicious] score  45 flagged  https://g00gle-login.com/signin
+OK  [suspicious] score  45 flagged  https://appleid-locked.info/unlock
+OK  [suspicious] score  55 flagged  http://secure.paypal.com.billing-check.top/confirm
+OK  [suspicious] score  45 flagged  https://whatsapp-gold-free.com/download
+ERR [suspicious] score  25 passed   http://hbl-online-banking.net/login
+OK  [suspicious] score  40 flagged  https://youtube.com.watch-video.ru/free
+ERR [suspicious] score  25 passed   http://wallet-recover.xyz/otp
+OK  [suspicious] score  35 flagged  https://linkedin-jobs-offer.com/apply
+OK  [suspicious] score  45 flagged  https://instagram-verified-badge.com/claim

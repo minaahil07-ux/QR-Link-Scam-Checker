@@ -1,0 +1,55 @@
+{
+  "max_score": 100,
+  "levels": [
+    {"max": 25, "label": "Low"},
+    {"max": 50, "label": "Moderate"},
+    {"max": 75, "label": "High"},
+    {"max": 100, "label": "Critical"}
+  ],
+  "rules": {
+    "lookalike_domain": {
+      "name": "Lookalike domain",
+      "points": 35,
+      "explanation": "Scammers register addresses that look almost identical to a trusted brand, using small spelling changes, swapped letters or numbers, or the brand name inside a different address."
+    },
+    "ip_address": {
+      "name": "IP address instead of a website name",
+      "points": 30,
+      "explanation": "Genuine services almost always use a proper website name. A raw number is often used to hide who owns the site."
+    },
+    "at_symbol": {
+      "name": "@ symbol trick",
+      "points": 45,
+      "explanation": "Browsers ignore everything before the @ symbol. Scammers put a trusted name there so the link looks safe, while the real destination comes after it."
+    },
+    "shortener": {
+      "name": "Shortened link",
+      "points": 20,
+      "explanation": "Short links hide the real destination, so you cannot judge the site before opening it."
+    },
+    "no_https": {
+      "name": "No HTTPS encryption",
+      "points": 15,
+      "explanation": "The link starts with http instead of https, so information you type could be read on the way. Most genuine login and payment pages use https."
+    },
+    "misleading_subdomain": {
+      "name": "Misleading subdomain",
+      "points": 30,
+      "explanation": "A trusted brand name placed in front of an unrelated address, or many layered subdomains, is a common trick to make a fake site look official."
+    },
+    "suspicious_keywords": {
+      "name": "Suspicious keywords",
+      "points": 10,
+      "explanation": "Words like login, verify or refund are often used to create urgency or pressure you to enter personal details."
+    }
+  },
+  "shorteners": [
+    "bit.ly", "tinyurl.com", "t.co", "goo.gl", "is.gd", "ow.ly",
+    "cutt.ly", "rb.gy", "tiny.cc", "shorturl.at"
+  ],
+  "keywords": [
+    "login", "signin", "verify", "secure", "account", "update", "confirm",
+    "password", "bank", "wallet", "payment", "otp", "prize", "reward",
+    "free", "urgent", "suspend", "unlock", "refund", "claim"
+  ]
+}
