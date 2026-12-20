@@ -1,0 +1,1 @@
+# QR-Link-Scam-Checker
